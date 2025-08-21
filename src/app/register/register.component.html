@@ -1,0 +1,17 @@
+<form [formGroup]="form" (ngSubmit)="submit()" class="form">
+  <label
+    >Username
+    <input type="text" formControlName="username" />
+  </label>
+  <label
+    >Password
+    <input type="password" formControlName="password" />
+  </label>
+  <button [disabled]="form.invalid || busy">
+    {{ busy ? "Creating..." : "Register" }}
+  </button>
+  @if(error) {
+  <p class="err">{{ error }}</p>
+  }
+  <p>Already have an account? <a routerLink="/login">Login</a></p>
+</form>

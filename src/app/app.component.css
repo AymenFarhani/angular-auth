@@ -1,0 +1,22 @@
+.nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+}
+.brand {
+  font-weight: 600;
+  text-decoration: none;
+}
+.spacer {
+  flex: 1;
+}
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+button {
+  cursor: pointer;
+}

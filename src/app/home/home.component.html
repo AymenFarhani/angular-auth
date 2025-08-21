@@ -1,0 +1,9 @@
+<h1>Welcome 👋</h1>
+@if(!auth.isAuthenticated()){
+<p>
+  Please <a routerLink="/login">login</a> or
+  <a routerLink="/register">register</a>.
+</p>
+} @if (auth.isAuthenticated()) {
+<p>You are logged in.</p>
+}
